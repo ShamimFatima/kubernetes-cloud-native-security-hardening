@@ -1,0 +1,10 @@
+
+# Private credentials
+supply-chain/cosign.key
+*.token
+.env
+
+supply-chain/cosign.key
+*.token
+.env
+kube-bench.tar.gz
